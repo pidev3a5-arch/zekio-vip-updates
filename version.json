@@ -1,9 +1,9 @@
 {
-  "version": "0.6.1",
+  "version": "0.6.2",
   "url": "",
-  "notes": "Pictures and the PDF guide work again: Microsoft Edge starts every time.",
-  "file": "https://github.com/pidev3a5-arch/zekio-vip-updates/releases/download/v0.6.1/zekio-vip-0.6.1.bin",
-  "size": 31898755,
-  "sha256": "a54a8c1a5dc2997f5e97d681ed4c829e2a437f2f9a9bbc4e18029906bbd380f2",
-  "sig": "RGEgQEWXAcnKYwXYDc/qciZptqJ1MhCfY73ugSh1bZiQrTyZ+motD4hVS7+uB+Rv0gcDQAs2Xv1dsPpZUYh/DA=="
+  "notes": "A pop-up at the start tells you about a new version. Most filters are dropdown lists, and every longer table and matrix has a search box. Old pages are always removed from the Power BI project. The limit of Antigravity is shown.",
+  "file": "https://github.com/pidev3a5-arch/zekio-vip-updates/releases/download/v0.6.2/zekio-vip-0.6.2.bin",
+  "size": 31912706,
+  "sha256": "728cbc96c9e8400c500c0011f7023a8f43813ef9439347a0faa08ff2090a678a",
+  "sig": "0He7s1wuImHogynsOPWpnHRWensdl8HEXbT8l8wyCZZTv+HayeiOGQxPoB8DPcjG9xx6JjVX+Gal/3W9XrlgAg=="
 }
