@@ -1,9 +1,9 @@
 {
-  "version": "0.6.2",
+  "version": "0.6.3",
   "url": "",
-  "notes": "A pop-up at the start tells you about a new version. Most filters are dropdown lists, and every longer table and matrix has a search box. Old pages are always removed from the Power BI project. The limit of Antigravity is shown.",
-  "file": "https://github.com/pidev3a5-arch/zekio-vip-updates/releases/download/v0.6.2/zekio-vip-0.6.2.bin",
-  "size": 31912706,
-  "sha256": "728cbc96c9e8400c500c0011f7023a8f43813ef9439347a0faa08ff2090a678a",
-  "sig": "0He7s1wuImHogynsOPWpnHRWensdl8HEXbT8l8wyCZZTv+HayeiOGQxPoB8DPcjG9xx6JjVX+Gal/3W9XrlgAg=="
+  "notes": "Several choices in a dropdown list show the first name and how many more, such as Homes +3. The Android app gets its notifications directly from your computer, and you can send photos from your phone.",
+  "file": "https://github.com/pidev3a5-arch/zekio-vip-updates/releases/download/v0.6.3/zekio-vip-0.6.3.bin",
+  "size": 31941994,
+  "sha256": "fdef6fe7d27d3b5b3e1f9b76c491534f42cf8150268a8cfca10e650c20c2608c",
+  "sig": "y5rjlfMKIbhVcGa4YdSIk/WLRBKNVYR/NTTJKr8YFIsct2SAMU4HUSeNXaH52FRg6Dbv+HUFSvUCcwRkYmTABg=="
 }
