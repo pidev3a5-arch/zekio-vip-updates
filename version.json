@@ -1,9 +1,9 @@
 {
-  "version": "0.6.4",
+  "version": "0.7.0",
   "url": "",
-  "notes": "Closing the window keeps Zekio VIP running next to the clock, so your phone stays connected. On the same Wi-Fi your phone is remembered after a restart. The Android app now updates itself from your computer.",
-  "file": "https://github.com/pidev3a5-arch/zekio-vip-updates/releases/download/v0.6.4/zekio-vip-0.6.4.bin",
-  "size": 32201129,
-  "sha256": "6ccaae6237558c9b35bea44e6beba4c2fe0ea091d3ae53ad9fe79541fd974bd7",
-  "sig": "CNCuMEoYfBcpe7rflR40ztqDXLLGNioY4tlyAfkl/y7QRRSYiu1gCXVwP8OeIpZ0RYVqqOX43hSwVRScluSIAg=="
+  "notes": "See every page as a mockup and approve it before it is built. A live link in the user guide. Projects are numbered from 1. QR codes for both apps in App info.",
+  "file": "https://github.com/pidev3a5-arch/zekio-vip-updates/releases/download/v0.7.0/zekio-vip-0.7.0.bin",
+  "size": 32199598,
+  "sha256": "2a874d907d87134f126296e5b7bf8a2c9e84fac5568b92d93258ec207c6fa8c7",
+  "sig": "UvEyfvGUv90Nb0P5Qu40NpBvyYP0d8waGkHwuq8hyPa4l8hn8upzdaYSAenhHzA3gF79ehKzPEep/43cxUhkCA=="
 }
