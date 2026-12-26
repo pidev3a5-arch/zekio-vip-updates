@@ -1,9 +1,9 @@
 {
-  "version": "0.6.3",
+  "version": "0.6.4",
   "url": "",
-  "notes": "Several choices in a dropdown list show the first name and how many more, such as Homes +3. The Android app gets its notifications directly from your computer, and you can send photos from your phone.",
-  "file": "https://github.com/pidev3a5-arch/zekio-vip-updates/releases/download/v0.6.3/zekio-vip-0.6.3.bin",
-  "size": 31941994,
-  "sha256": "fdef6fe7d27d3b5b3e1f9b76c491534f42cf8150268a8cfca10e650c20c2608c",
-  "sig": "y5rjlfMKIbhVcGa4YdSIk/WLRBKNVYR/NTTJKr8YFIsct2SAMU4HUSeNXaH52FRg6Dbv+HUFSvUCcwRkYmTABg=="
+  "notes": "Closing the window keeps Zekio VIP running next to the clock, so your phone stays connected. On the same Wi-Fi your phone is remembered after a restart. The Android app now updates itself from your computer.",
+  "file": "https://github.com/pidev3a5-arch/zekio-vip-updates/releases/download/v0.6.4/zekio-vip-0.6.4.bin",
+  "size": 32201129,
+  "sha256": "6ccaae6237558c9b35bea44e6beba4c2fe0ea091d3ae53ad9fe79541fd974bd7",
+  "sig": "CNCuMEoYfBcpe7rflR40ztqDXLLGNioY4tlyAfkl/y7QRRSYiu1gCXVwP8OeIpZ0RYVqqOX43hSwVRScluSIAg=="
 }
