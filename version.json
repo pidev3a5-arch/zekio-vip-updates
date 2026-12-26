@@ -1,9 +1,9 @@
 {
-  "version": "0.8.1",
+  "version": "0.8.2",
   "url": "",
-  "notes": "The left list names the agent of each project. The arrow always leads to all your projects. A finished project has five folders in order, a text that explains them and one zip. On the phone, Limits reads every agent again and shows what is left.",
-  "file": "https://github.com/pidev3a5-arch/zekio-vip-updates/releases/download/v0.8.1/zekio-vip-0.8.1.bin",
-  "size": 32219600,
-  "sha256": "2a9c86f1be587bd7e4cb36e568f40d0b309d7be7523748d78628e98f1cee90a7",
-  "sig": "95PY7yFlrrozE5JE1/VcC4HtglpwuayVXpDXYtkyOZRcQNU6a6lnraLhZzLotz/U+rbMNHVw5SsoANjxDjgeAg=="
+  "notes": "A small power icon at the top left closes the app completely, after a question. Two user guides are in the app: press the question mark at the bottom left. When a project is finished, the app closes the Power BI windows that it opened itself.",
+  "file": "https://github.com/pidev3a5-arch/zekio-vip-updates/releases/download/v0.8.2/zekio-vip-0.8.2.bin",
+  "size": 35534857,
+  "sha256": "dc3bc6ab620608ed2366faec25d183ef42eea7f8af075ff3e16c244704625a2b",
+  "sig": "Iz250HepWby5bdleNuAvUILU6dAYt06AjZeaQgGgaAzVr23TCk9xdpmnrVzfwSTeYMKimcFSEgbSTQ+mD9QTBA=="
 }
