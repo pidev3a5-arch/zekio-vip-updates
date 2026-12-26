@@ -1,9 +1,9 @@
 {
-  "version": "0.8.0",
+  "version": "0.8.1",
   "url": "",
-  "notes": "Several projects at once: three by default, 1 to 4 in Settings. The others wait in line, with Start now. When a limit is short you choose: start anyway, use another agent, or wait. A Done button in the agent panel.",
-  "file": "https://github.com/pidev3a5-arch/zekio-vip-updates/releases/download/v0.8.0/zekio-vip-0.8.0.bin",
-  "size": 32205705,
-  "sha256": "524781415d290aed2ef8335af9810dae478d6a9db8f6f842ed74df7964d19823",
-  "sig": "SZvHA86VSvUuMth0E5glZTCD4wxbEVEBXbMucCGC2niDUHGarexJxBr4UpQhzHlf0F3CO01z+STTMrcwQyaGBw=="
+  "notes": "The left list names the agent of each project. The arrow always leads to all your projects. A finished project has five folders in order, a text that explains them and one zip. On the phone, Limits reads every agent again and shows what is left.",
+  "file": "https://github.com/pidev3a5-arch/zekio-vip-updates/releases/download/v0.8.1/zekio-vip-0.8.1.bin",
+  "size": 32219600,
+  "sha256": "2a9c86f1be587bd7e4cb36e568f40d0b309d7be7523748d78628e98f1cee90a7",
+  "sig": "95PY7yFlrrozE5JE1/VcC4HtglpwuayVXpDXYtkyOZRcQNU6a6lnraLhZzLotz/U+rbMNHVw5SsoANjxDjgeAg=="
 }
