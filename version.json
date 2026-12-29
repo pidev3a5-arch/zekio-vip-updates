@@ -1,9 +1,9 @@
 {
-  "version": "0.8.3",
+  "version": "0.8.4",
   "url": "",
-  "notes": "The two user guides now open: press the question mark at the bottom left and choose one.",
-  "file": "https://github.com/pidev3a5-arch/zekio-vip-updates/releases/download/v0.8.3/zekio-vip-0.8.3.bin",
-  "size": 35551259,
-  "sha256": "c5d8c0ece37aa16ddb62f4d9ae5eb47976bdc63da99439d80a8523ed9d8238fa",
-  "sig": "EDL7viM3wsroDUe16WSMj5FI98TkvjDrn5YJHaTmwLoFNZ62n4EqEgW7p8dEi4uzmT8ptPX3CQn16Mz0UjrFCw=="
+  "notes": "The panel says whose Claude account it is and can change it. The new account brings its own limit at once, also on the phone.",
+  "file": "https://github.com/pidev3a5-arch/zekio-vip-updates/releases/download/v0.8.4/zekio-vip-0.8.4.bin",
+  "size": 35550565,
+  "sha256": "0be14d994df732ed9d233267d9b63e0a542af47274ff09b76f5b5e2c14a448fa",
+  "sig": "i/LS2aRYCDgDq4Z9Ke2XjPFMb25KldF9J2R9jKxgpQh+djnN/m9FmG7vcsx+MQnOkhLMSWQ4F+T5N3tc4IdsCQ=="
 }
