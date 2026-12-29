@@ -1,9 +1,9 @@
 {
-  "version": "0.8.4",
+  "version": "0.8.5",
   "url": "",
-  "notes": "The panel says whose Claude account it is and can change it. The new account brings its own limit at once, also on the phone.",
-  "file": "https://github.com/pidev3a5-arch/zekio-vip-updates/releases/download/v0.8.4/zekio-vip-0.8.4.bin",
-  "size": 35550565,
-  "sha256": "0be14d994df732ed9d233267d9b63e0a542af47274ff09b76f5b5e2c14a448fa",
-  "sig": "i/LS2aRYCDgDq4Z9Ke2XjPFMb25KldF9J2R9jKxgpQh+djnN/m9FmG7vcsx+MQnOkhLMSWQ4F+T5N3tc4IdsCQ=="
+  "notes": "New reports have a green theme in place of the teal one: the deep green of the Repair report, in light and dark.",
+  "file": "https://github.com/pidev3a5-arch/zekio-vip-updates/releases/download/v0.8.5/zekio-vip-0.8.5.bin",
+  "size": 35539116,
+  "sha256": "f2bb143946fad672fd7aa724d6973377adcfd87a25d3e2dc27df60fd9dd072c9",
+  "sig": "LMFWiQt+jddqr0vMatTZtbPCv1idJNTubsdPWeAJYRIPgwWpbPGTA6eXbzECGue/RIEJG0ETx/TNENNp2i+kDw=="
 }
